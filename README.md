@@ -380,6 +380,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[experimental]** [hermes-autonomous-server](https://github.com/JackTheGit/hermes-autonomous-server) by [JackTheGit](https://github.com/JackTheGit) - Headless Hermes deployment with systemd and cron on Linux servers. Runs unattended.
 - **[beta]** [Nora](https://github.com/solomon2773/nora) by [solomon2773](https://github.com/solomon2773) - Self-hosted control plane for Hermes and OpenClaw fleets on Docker or Kubernetes. Includes lifecycle controls, logs, terminal and file access, RBAC, encrypted provider secrets, monitoring, REST, CLI, and MCP interfaces. Apache-2.0.
 - **[beta]** [Hermes-OTG](https://github.com/MilkyWay008/Hermes-OTG) by [MilkyWay008](https://github.com/MilkyWay008) - Hermes on a USB stick — a rescue companion for recovering a broken host install without rebuilding the machine.
+- **[beta]** [Agent Barn](https://github.com/aai-labs/agent-barn) by [aai-labs](https://github.com/aai-labs) - Open-source (Apache-2.0) control plane for AI agents. Runs Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm; teams talk to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded.
 
 <br>
 
