@@ -17,6 +17,10 @@ All notable changes to this curated list are documented here.
 
 - README hero: single social card + system blueprint; tighter lede (less marketing density)
 
+### Removed
+
+- 9 entries whose repositories or links no longer resolve (link check 404s)
+
 ## 2026-07-04
 
 - Ecosystem status refresh (Hermes v0.18.x)
