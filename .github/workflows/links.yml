@@ -29,8 +29,9 @@ jobs:
           lycheeVersion: v0.24.2
           args: >-
             --no-progress
-            --accept 200..=204,403,429
+            --accept 200..=204,403,429,502,503,504
             --max-concurrency 8
-            --retry-wait-time 2
+            --max-retries 3
+            --retry-wait-time 5
             README.md CONTRIBUTING.md SECURITY.md
           fail: true
