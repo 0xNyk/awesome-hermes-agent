@@ -358,6 +358,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [hermes-super-agent](https://github.com/JerryLiu369/hermes-super-agent) by [JerryLiu369](https://github.com/JerryLiu369) - Governance plugin for messaging-gateway Hermes: turn budgets, briefed background subagents, loop guards, and a local SQLite task ledger. No extra LLM calls.
 - **[beta]** [agent-web-search](https://github.com/JerryLiu369/agent-web-search) by [JerryLiu369](https://github.com/JerryLiu369) - Multi-provider `web_search` plugin, CLI, and MCP server (16 backends). Keyless defaults (DDGS/Exa/Parallel); commercial backends need user API keys. Distinct from hermes-web-search-plus.
 
+- **[beta]** [hermes-agent-batch](https://github.com/raaaas/hermes-agent-batch) by [raaaas](https://github.com/raaaas) - Parallel AI task orchestrator plugin: paste a task list, phase it, dispatch one GitHub Actions agent per task on its own branch, track the resulting PRs from a Hermes desktop panel. Free-tier runners (opencode/kilo keyless) or BYOK (cline, claude-code, codex, dsh + provider keys). Official plugin catalog submission in review. End-to-end verified: dispatch -> sandboxed agent -> commit -> PR.
 ### Skill Registries & Discovery
 
 - **[beta]** [hermeshub](https://github.com/amanning3390/hermeshub) by [amanning3390](https://github.com/amanning3390) - Browse, share, and install community skills for Hermes. Community hub for skill discovery, still early but growing.
