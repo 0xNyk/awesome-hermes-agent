@@ -272,6 +272,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) by [CosmoBlk](https://github.com/CosmoBlk) - Dependency-free SKILL.md for email marketing: building welcome, abandoned-cart, and win-back flows, segmentation, copy and design direction, deliverability diagnosis, and a compliance and benchmark reference. The author co-founded an ESP the skill can drive; the skill is ESP-neutral.
 - **[beta]** [Bowmark](https://github.com/bowmark-ai/skill) by [bowmark-ai](https://github.com/bowmark-ai) - agentskills.io skill that runs typed functions against live websites via Bowmark's hosted MCP. Paid API (accounts start with a $10 credit).
 
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.
 ### Plugins
 
 - **[experimental]** [hermes-payguard](https://github.com/nativ3ai/hermes-payguard) by [nativ3ai](https://github.com/nativ3ai) - Safe USDC and x402 payment plugin. Lets Hermes send and receive payments with configurable spending limits and approval flows.
