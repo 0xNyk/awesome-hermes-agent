@@ -231,6 +231,8 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [lite-computer-agent-kit](https://github.com/DustMinerX/lite-computer-agent-kit) by [DustMinerX](https://github.com/DustMinerX) - Skill plus MCP connection so Hermes can write HTML pages into a lite.computer Showspace. Requires the paid lite.computer Mac app (14-day trial, then $49).
 - **[experimental]** [AgentCV skill](https://github.com/intronode/agentcv-skills) by [intronode](https://github.com/intronode) - Writes a local TEAM.md (Mermaid org chart) from Claude Code agent frontmatter, not prompt bodies. Optional public AgentCV link. MIT-0.
 
+- **[beta]** [levea-ai-video-editor](https://github.com/brajendrak00068/agentic-ai-video-production) by [brajendrak00068](https://github.com/brajendrak00068) - Hermes plugin (`hermes-plugin/`), skill, and MCP server (`levea-mcp-server`) for timeline video editing, 200+ caption templates, 9:16 vertical reframing, B-roll, and MP4 export. Sends media and prompts to the hosted Levea cloud API (requires a free or paid Levea API key).
+
 ### agentskills.io Ecosystem
 
 > Skills built on the [agentskills.io](https://agentskills.io) open standard — compatible across Hermes and other agent platforms.
