@@ -488,6 +488,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [hermes-agent-operator](https://github.com/hermeum/hermes-agent-operator) by [hermeum](https://github.com/hermeum) - Kubernetes operator that runs Hermes agents as `HermesAgent` custom resources holding config, skills, crons, profiles, and env, reconciles drift, and supports persistent storage with CSI snapshots. Installs with Helm and ships a companion skill for writing manifests.
 - **[experimental]** [agentsec (Yuanxingmu)](https://github.com/yh-l20/agentsec) by [yh-l20](https://github.com/yh-l20) - Linux/WSL workbench for running Hermes with task-scoped document access and fixed outbound destinations. The host keeps permission state and model credentials outside the agent process, and labelled sensitive fields can be masked before the model sees them.
 - **[experimental]** [aideploy](https://github.com/belongnet/aideploy) by [belongnet](https://github.com/belongnet) - Deployment kit and CLI that launches a private Hermes agent on a server in your own cloud account (public beta path: DigitalOcean, Telegram, and Tailscale). Needs your DigitalOcean, AI provider, Telegram, and Tailscale keys. The stack is Apache-2.0; the `cli/` directory is FSL-1.1-ALv2 (source-available, not OSI open source).
+- **[SpecStream](https://specstream.ai)** - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 <br>
 
