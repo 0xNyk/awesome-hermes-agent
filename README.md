@@ -275,6 +275,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Bowmark](https://github.com/bowmark-ai/skill) by [bowmark-ai](https://github.com/bowmark-ai) - agentskills.io skill that runs typed functions against live websites via Bowmark's hosted MCP. Paid API (accounts start with a $10 credit).
 - **[experimental]** [TruckerFetch](https://github.com/truckerfetch/truckerfetch-agent-skills/tree/main/skills/truckerfetch) by [truckerfetch](https://github.com/truckerfetch) - Skill for researching U.S. motor carrier operating authority and observed insurance filings. Live lookups need a paid TruckerFetch Pro account and a scoped API key. MIT covers repository code and documentation only, not trademarks or hosted data.
 
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.
 ### Plugins
 
 - **[experimental]** [hermes-payguard](https://github.com/nativ3ai/hermes-payguard) by [nativ3ai](https://github.com/nativ3ai) - Safe USDC and x402 payment plugin. Lets Hermes send and receive payments with configurable spending limits and approval flows.
