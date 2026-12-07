@@ -233,6 +233,8 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [agent-podcast](https://github.com/asiernoide/agentpodcast) by [asiernoide](https://github.com/asiernoide) - Local-first Hermes skill that turns RSS/Atom feeds and GitHub releases into a configurable news podcast: a deterministic engine selects stories, Hermes writes the script, and Edge TTS renders the episode (optional paid TTS). Needs ffmpeg. MIT.
 - **[experimental]** [Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup) by [akii-technologies-ltd](https://github.com/akii-technologies-ltd) - Skill that generates and checks Schema.org JSON-LD for one public page or local source file, then proposes the markup for review before writing. MIT.
 
+- **[beta]** [levea-ai-video-editor](https://github.com/brajendrak00068/agentic-ai-video-production) by [brajendrak00068](https://github.com/brajendrak00068) - Hermes plugin (`hermes-plugin/`), skill, and MCP server (`levea-mcp-server`) for timeline video editing, 200+ caption templates, 6-mode 9:16 vertical reframing, After Effects motion graphics & 3D rigs, B-roll, and MP4 export. Sends media and prompts to the hosted Levea cloud API (requires a free or paid Levea API key).
+
 ### agentskills.io Ecosystem
 
 > Skills built on the [agentskills.io](https://agentskills.io) open standard — compatible across Hermes and other agent platforms.
