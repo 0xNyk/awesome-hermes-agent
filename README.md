@@ -424,6 +424,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 
 > Applications, CLIs, and utilities built on top of or alongside Hermes Agent.
 
+- [OLEG x402 Tools](https://x402.fored.id/) - Streamable HTTP MCP (`https://x402.fored.id/mcp`) & x402 v2 Base USDC server with 159 deterministic security, DNS/TLS, supply-chain, and Web3 audit tools for autonomous agents.
 - **[production]** [hermes-workspace](https://github.com/outsourc-e/hermes-workspace) by [outsourc-e](https://github.com/outsourc-e) - Web-based workspace with chat, terminal, memory browser, skills manager, and inspector. The most complete GUI for Hermes. Built during the Nous Hackathon 2026.
 - **[beta]** [hermes-desktop](https://github.com/dodo-reach/hermes-desktop) by [dodo-reach](https://github.com/dodo-reach) - Native macOS workspace for Hermes built around a direct, host-first SSH connection model, with a real embedded terminal, session browsing, canonical file editing, skills browsing, and usage metrics without extra gateway or daemon layers.
 - **[production]** [mission-control](https://github.com/builderz-labs/mission-control) by [builderz-labs](https://github.com/builderz-labs) - Open-source dashboard for AI agent orchestration. Manage agent fleets, dispatch tasks, track costs, and coordinate multi-agent workflows. Self-hosted, SQLite-powered. 5.7k+ stars.
