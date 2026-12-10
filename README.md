@@ -274,6 +274,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) by [CosmoBlk](https://github.com/CosmoBlk) - Dependency-free SKILL.md for email marketing: building welcome, abandoned-cart, and win-back flows, segmentation, copy and design direction, deliverability diagnosis, and a compliance and benchmark reference. The author co-founded an ESP the skill can drive; the skill is ESP-neutral.
 - **[beta]** [Bowmark](https://github.com/bowmark-ai/skill) by [bowmark-ai](https://github.com/bowmark-ai) - agentskills.io skill that runs typed functions against live websites via Bowmark's hosted MCP. Paid API (accounts start with a $10 credit).
 - **[experimental]** [TruckerFetch](https://github.com/truckerfetch/truckerfetch-agent-skills/tree/main/skills/truckerfetch) by [truckerfetch](https://github.com/truckerfetch) - Skill for researching U.S. motor carrier operating authority and observed insurance filings. Live lookups need a paid TruckerFetch Pro account and a scoped API key. MIT covers repository code and documentation only, not trademarks or hosted data.
+- **[freeimagetovideo-mcp-skill](https://github.com/EdwinaLucas/freeimagetovideo-mcp-skill)** - Generate images and edit photos from a prompt with no API key and no account, through Kavel's anonymous endpoint — text-to-image plus face-preserving edits
 
 ### Plugins
 
