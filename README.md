@@ -233,6 +233,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [agent-podcast](https://github.com/asiernoide/agentpodcast) by [asiernoide](https://github.com/asiernoide) - Local-first Hermes skill that turns RSS/Atom feeds and GitHub releases into a configurable news podcast: a deterministic engine selects stories, Hermes writes the script, and Edge TTS renders the episode (optional paid TTS). Needs ffmpeg. MIT.
 - **[experimental]** [Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup) by [akii-technologies-ltd](https://github.com/akii-technologies-ltd) - Skill that generates and checks Schema.org JSON-LD for one public page or local source file, then proposes the markup for review before writing. MIT.
 - **[beta]** [VidNavigator skills](https://github.com/vidnavigator/skills) by [vidnavigator](https://github.com/vidnavigator) - agentskills.io skills for watching and searching online video through VidNavigator's hosted MCP server, without a local downloader.
+- **[beta]** [Revyl](https://github.com/RevylAI/revyl-cli) by [RevylAI](https://github.com/RevylAI) - agentskills.io skill and hosted MCP server that let an agent run and check its app on cloud iOS simulators, Android emulators, browsers, and Macs, with a screenshot per step. CLI is MIT. Requires a Revyl account (free tier, then pay-as-you-go).
 
 ### agentskills.io Ecosystem
 
@@ -424,6 +425,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [hermes-plugin-holographic](https://github.com/itpartypattaya/hermes-plugin-holographic) by [itpartypattaya](https://github.com/itpartypattaya) - Local SQLite + HRR memory provider (28 languages) continued outside Hermes core as the `holographic` provider. Optional embeddings are off by default. Independently maintained fork of the official NousResearch plugin.
 - **[beta]** [Brain Local Memory](https://github.com/dakshbhatia/hermes-brain-local-memory) by [dakshbhatia](https://github.com/dakshbhatia) - Local memory plugin that gives Hermes cited recall from earlier chats in the same profile, with no Brain account or API key required.
 - **[experimental]** [ColdMemory](https://github.com/ColdStack-dev/coldstack) by [ColdStack-dev](https://github.com/ColdStack-dev) - Local Apache-2.0 memory provider for Hermes (pip package `coldmemory`) with a decision ledger and disk-verified quotes from local files. Default retrieval is lexical; vector search is optional.
+- **[beta]** [EverOS](https://github.com/EverMind-AI/EverOS) by [EverMind-AI](https://github.com/EverMind-AI) - Local-first, Markdown-native long-term memory runtime and MCP server (`everos-mcp`). Stores profiles, episodes, and extracted skills as plain `.md` files indexed in SQLite and LanceDB for hybrid BM25 + vector recall. Apache-2.0.
 
 <br>
 
@@ -487,6 +489,8 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Spellwarden](https://github.com/spellwarden-ai/spellwarden) by [spellwarden-ai](https://github.com/spellwarden-ai) - Local Apache-2.0 scanner for skill packages, MCP configs, hooks, and instruction files. It reads files and does not execute them. It has no Hermes-specific integration.
 - **[experimental]** [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) by [CraftCamp1](https://github.com/CraftCamp1) - Linter CLI, GitHub Action, and editor extension for MCP server configs and agent instruction files, including secret and unpinned-install checks.
 - **[beta]** [Agent Primitives (ap)](https://github.com/xgbtxy/ap) by [xgbtxy](https://github.com/xgbtxy) - Zero-dependency Rust CLI and MCP server for Tree-sitter AST reads and edits across several languages.
+- **[beta]** [cocoindex-code (ccc)](https://github.com/cocoindex-io/cocoindex-code) by [cocoindex-io](https://github.com/cocoindex-io) - AST-based semantic code search with tree-sitter chunking, local or cloud embeddings, and incremental re-indexing. Ships as a CLI, an agentskills.io skill, and a stdio MCP server (`ccc mcp`). Sends anonymous usage telemetry. Apache-2.0.
+- **[beta]** [Hermes Conduit](https://github.com/kaishi00/hermes-conduit) by [kaishi00](https://github.com/kaishi00) - Unofficial native SwiftUI client for your own Hermes dashboard on iPhone, iPad, Apple Watch, and CarPlay, with an optional host plugin for push notifications, approvals, and voice calls through a push relay. MIT.
 
 ### Deployment
 
@@ -624,6 +628,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[experimental]** [hermes-agent-fr](https://github.com/taskawayfr/hermes-agent-fr) by [taskawayfr](https://github.com/taskawayfr) - French-language practical guide to Hermes Agent: installation, model and provider choice, the Telegram gateway, SOUL/skills/memory/profiles, approvals and security, cron, OpenClaw migration, hosting, and troubleshooting.
 
 ---
+- **[beta]** [hermes-brasil](https://github.com/Hermes-brasil/hermes-brasil) by [Hermes-brasil](https://github.com/Hermes-brasil) - Portuguese (pt-BR) community repo with about 20 skills and guides for Hermes Agent: install, cron, MCP servers, VPS operation, backups, and n8n, Telegram, and WhatsApp integrations. MIT.
 
 ## Operational Playbooks
 
