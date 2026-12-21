@@ -487,6 +487,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Spellwarden](https://github.com/spellwarden-ai/spellwarden) by [spellwarden-ai](https://github.com/spellwarden-ai) - Local Apache-2.0 scanner for skill packages, MCP configs, hooks, and instruction files. It reads files and does not execute them. It has no Hermes-specific integration.
 - **[experimental]** [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) by [CraftCamp1](https://github.com/CraftCamp1) - Linter CLI, GitHub Action, and editor extension for MCP server configs and agent instruction files, including secret and unpinned-install checks.
 - **[beta]** [Agent Primitives (ap)](https://github.com/xgbtxy/ap) by [xgbtxy](https://github.com/xgbtxy) - Zero-dependency Rust CLI and MCP server for Tree-sitter AST reads and edits across several languages.
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
 
 ### Deployment
 
