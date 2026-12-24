@@ -233,6 +233,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [agent-podcast](https://github.com/asiernoide/agentpodcast) by [asiernoide](https://github.com/asiernoide) - Local-first Hermes skill that turns RSS/Atom feeds and GitHub releases into a configurable news podcast: a deterministic engine selects stories, Hermes writes the script, and Edge TTS renders the episode (optional paid TTS). Needs ffmpeg. MIT.
 - **[experimental]** [Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup) by [akii-technologies-ltd](https://github.com/akii-technologies-ltd) - Skill that generates and checks Schema.org JSON-LD for one public page or local source file, then proposes the markup for review before writing. MIT.
 - **[beta]** [VidNavigator skills](https://github.com/vidnavigator/skills) by [vidnavigator](https://github.com/vidnavigator) - agentskills.io skills for watching and searching online video through VidNavigator's hosted MCP server, without a local downloader.
+- **[Tenderline.uk UK Public Procurement](https://github.com/vividanalyticsuk/tenderline-ai-integrations)** — 4 MIT Agent Skills (`find-tenders`, `bid-no-bid`, `buyer-research`, `win-analysis`) paired with Tenderline.uk's hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1, [setup guide](https://tenderline.uk/ai-assistant)) for UK Find a Tender and Contracts Finder intelligence.
 
 ### agentskills.io Ecosystem
 
