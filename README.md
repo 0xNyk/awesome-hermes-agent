@@ -235,6 +235,8 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [VidNavigator skills](https://github.com/vidnavigator/skills) by [vidnavigator](https://github.com/vidnavigator) - agentskills.io skills for watching and searching online video through VidNavigator's hosted MCP server, without a local downloader.
 - **[beta]** [Revyl](https://github.com/RevylAI/revyl-cli) by [RevylAI](https://github.com/RevylAI) - agentskills.io skill and hosted MCP server that let an agent run and check its app on cloud iOS simulators, Android emulators, browsers, and Macs, with a screenshot per step. CLI is MIT. Requires a Revyl account (free tier, then pay-as-you-go).
 - **[beta]** [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) by [nowork-studio](https://github.com/nowork-studio) - MIT Agent Skills plugin with SEO, GEO, content, and ad-workflow skills, plus an optional hosted OAuth MCP server for ad platforms, GA4, Search Console, and WordPress. The skills are free; the hosted MCP has a free tier and paid plans.
+- **[beta]** [cocomem](https://github.com/cocoindex-io/cocomem) by [cocoindex-io](https://github.com/cocoindex-io) - Local full-text search over Claude Code, Codex, Gemini CLI, opencode, and Cursor session logs, indexed into SQLite (FTS5 plus read-only SQL) with no model or embeddings. Usable from Hermes through an agentskills.io skill (`hermes skills install cocoindex-io/cocomem/skills/cocomem`) or a stdio MCP server.
+- **[beta]** [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) by [bmtrnavsky](https://github.com/bmtrnavsky) - Coding-agent skill pack for non-engineers built around a Define/Plan/Build/Verify loop, stakes tiers, and behavioral tests that refuse to ship past a failed check.
 
 ### agentskills.io Ecosystem
 
@@ -431,6 +433,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[experimental]** [ColdMemory](https://github.com/ColdStack-dev/coldstack) by [ColdStack-dev](https://github.com/ColdStack-dev) - Local Apache-2.0 memory provider for Hermes (pip package `coldmemory`) with a decision ledger and disk-verified quotes from local files. Default retrieval is lexical; vector search is optional.
 - **[beta]** [EverOS](https://github.com/EverMind-AI/EverOS) by [EverMind-AI](https://github.com/EverMind-AI) - Local-first, Markdown-native long-term memory runtime and MCP server (`everos-mcp`). Stores profiles, episodes, and extracted skills as plain `.md` files indexed in SQLite and LanceDB for hybrid BM25 + vector recall. Apache-2.0.
 - **[beta]** [LCM-X](https://github.com/electricsheephq/lcm-x) by [electricsheephq](https://github.com/electricsheephq) - Lossless memory for Hermes Agent: every message stays word for word in one local SQLite file instead of being compacted away, and the agent searches and reopens it with `lcm_*` tools. Grew out of hermes-lcm and is developed separately; installable from the Hermes plugin catalog as `hermes-lcm-x`. No account or extra API key. MIT.
+- **[beta]** [KYB](https://github.com/alex09x/kyb) by [alex09x](https://github.com/alex09x) - Self-hosted memory provider for Hermes backed by a Git-versioned knowledge base. Hermes can search notes, read individual notes, and save facts explicitly, with a separate tag and key prefix per profile by default.
 
 <br>
 
