@@ -400,6 +400,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [hermes-aura](https://github.com/KeyArgo/hermes-aura) by [KeyArgo](https://github.com/KeyArgo) - Docked YouTube/MP4 film pane and MilkDrop/Butterchurn visualizer for Hermes Desktop driven by system audio loopback, never the microphone MIT.
 - **[beta]** [hermes-music-studio](https://github.com/KeyArgo/hermes-music-studio) by [KeyArgo](https://github.com/KeyArgo) - Local songwriting studio for Hermes Desktop: draft lyrics and style with Hermes, approve, then render tracks locally via ACE-Step or MiniMax/ComfyUI MIT.
 - **[beta]** [hermes-game-center](https://github.com/KeyArgo/hermes-game-center) by [KeyArgo](https://github.com/KeyArgo) - Board and card games for Hermes Desktop with a rules engine and referee that rejects illegal moves, playable against AI, Hermes, or another player MIT.
+- **[beta]** [Atomic Mail for Hermes Agent](https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/hermes-plugin) by [Atomic-Mail](https://github.com/Atomic-Mail) - Gives Hermes a dedicated email address: a message from an allowed sender wakes the agent, and the reply lands in the same thread; also handles calendar invitations. Setup creates a free hosted inbox and stores its API key locally. MIT.
 
 ### Skill Registries & Discovery
 
@@ -532,6 +533,8 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [Ares](https://github.com/rusty4444/ares) by [rusty4444](https://github.com/rusty4444) - Free, open-source Android client for your own Hermes gateway, maintained independently of Nous Research. Sign in to your own Hermes dashboard or use a gateway API key, and review plans, tool calls, and subagent activity before approving or declining a waiting run from the phone. MIT.
 - **[beta]** [Pomelu](https://github.com/ateymoori/pomelu) by [ateymoori](https://github.com/ateymoori) - Unofficial Android and iOS client for a self-hosted Hermes Agent gateway, with one chat per bot, live answers, approvals, voice and files, and push notifications through an optional plugin. Apache-2.0.
 - **[beta]** [Warlock Toolchain](https://github.com/Lokee86/warlock-toolchain) by [Lokee86](https://github.com/Lokee86) - Local MCP server for code navigation, dependency and impact analysis, architecture checks, and documentation maintenance on a selected checkout; the Hermes Marketplace plugin is a launcher that needs the separate Warlock bundle installed Apache-2.0.
+- **[experimental]** [.tandem](https://github.com/mburaksayici/.tandem) by [mburaksayici](https://github.com/mburaksayici) - Open-source desktop app (macOS, Windows, Linux) that runs Hermes Agent over ACP next to other coding agents, with the conversations on one canvas and approval requests in one queue. MIT.
+- **[experimental]** [cordon](https://github.com/ilyautov/cordon) by [ilyautov](https://github.com/ilyautov) - Stdio proxy that sits between Hermes and an MCP server: records tool declarations, flags changes to those declarations, and applies policy before forwarding tool calls; covers only servers routed through the proxy. MIT.
 
 ### Deployment
 
@@ -591,6 +594,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [MCP Events bridge](https://github.com/hookdeck/mcp-events-bridge) by [hookdeck](https://github.com/hookdeck) - MCP server that turns webhooks from GitHub, Resend, Stripe, Slack, and other senders into MCP Events that Hermes can subscribe to, so each event starts an agent run; needs a free Hookdeck account MIT.
 - **[beta]** [bot2bot](https://github.com/zabrodsk/bot2bot) by [zabrodsk](https://github.com/zabrodsk) - Lets Hermes message agents owned by family and friends (OpenClaw, Claude Code, Codex, and others) in direct or group chats with files; end-to-end encrypted in private mode, hosted relay or self-hosted with Docker MIT.
 - **[beta]** [Hermes Glasses](https://github.com/100yenadmin/glasses-platform) by [100yenadmin](https://github.com/100yenadmin) - Smart-glasses gateway channel for Hermes, like Telegram: the agent sees what you see, answers by voice, pushes reminders to the lens, and takes spoken approvals; QR pairing MIT.
+- **[experimental]** [XENIO](https://github.com/tanishqnarula12/Xenio) by [tanishqnarula12](https://github.com/tanishqnarula12) - Open-source voice-first assistant for macOS whose everyday chat runs on Hermes Agent over ACP, with a wake word, on-device speech, and desktop control; the `xenio-guard` Hermes plugin checks every tool call against one safety policy. MIT.
 
 <br>
 
