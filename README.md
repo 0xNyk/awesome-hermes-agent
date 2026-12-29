@@ -482,6 +482,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 
 > Applications, CLIs, and utilities built on top of or alongside Hermes Agent.
 
+- **[production]** [inboxsubmit](https://github.com/sonnet35/inboxsubmit) by [sonnet35](https://github.com/sonnet35) - Zero-auth public inbound network identity for AI agents: disposable email inboxes (*@in.inboxsubmit.com) with OTP/link extraction, live public webhook receivers, and permanent sandboxed HTML/JSON/image hosting via REST API and Streamable HTTP MCP (`https://inboxsubmit.com/api/mcp`).
 - **[production]** [hermes-workspace](https://github.com/outsourc-e/hermes-workspace) by [outsourc-e](https://github.com/outsourc-e) - Web-based workspace with chat, terminal, memory browser, skills manager, and inspector. The most complete GUI for Hermes. Built during the Nous Hackathon 2026.
 - **[beta]** [hermes-desktop](https://github.com/dodo-reach/hermes-desktop) by [dodo-reach](https://github.com/dodo-reach) - Native macOS workspace for Hermes built around a direct, host-first SSH connection model, with a real embedded terminal, session browsing, canonical file editing, skills browsing, and usage metrics without extra gateway or daemon layers.
 - **[production]** [mission-control](https://github.com/builderz-labs/mission-control) by [builderz-labs](https://github.com/builderz-labs) - Open-source dashboard for AI agent orchestration. Manage agent fleets, dispatch tasks, track costs, and coordinate multi-agent workflows. Self-hosted, SQLite-powered. 5.7k+ stars.
