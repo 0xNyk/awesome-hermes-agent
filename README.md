@@ -157,6 +157,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 
 ### Community Skills
 
+- **[production]** [rankinpublic-agents](https://github.com/sonnet35/rankinpublic-agents) by [sonnet35](https://github.com/sonnet35) - Zero-auth skill and remote MCP server (`https://rankinpublic.xyz/api/mcp`) for submitting SaaS and indie products to [RankInPublic](https://rankinpublic.xyz) (DR 55) with automated dofollow backlink verification.
 - **[beta]** [hermes-plugins](https://github.com/42-evey/hermes-plugins) by [42-evey](https://github.com/42-evey) - Plugin suite: Discord voice bridge with Gemini Live, WhatsApp bridge, goal management, inter-agent bridge, model selection, and cost control. Maintained by a frequent Hermes core contributor.
 - **[beta]** [hermes-skill-factory](https://github.com/Romanescu11/hermes-skill-factory) by [Romanescu11](https://github.com/Romanescu11) - Meta-skill that auto-generates reusable skills from your workflows. Point it at a task you repeat and it creates a skill for it.
 - **[beta]** [litprog-skill](https://github.com/tlehman/litprog-skill) by [tlehman](https://github.com/tlehman) - Literate programming skill that works across Claude Code, OpenCode, and Hermes. Weaves code and prose into documented, executable notebooks.
