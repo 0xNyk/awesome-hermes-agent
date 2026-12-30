@@ -243,6 +243,7 @@ pruning, use the [Hermes Agent session management guide](https://www.nyk.dev/blo
 - **[beta]** [doc2md](https://github.com/ilyautov/doc2md) by [ilyautov](https://github.com/ilyautov) - Russian-language skill that converts a folder or list of mixed documents (Word, spreadsheets, presentations, PDFs, and CSV) into Markdown with a per-file summary; its Node.js wrapper runs Firecrawl's anydoc via npx, and the first run downloads the converter. MIT.
 - **[experimental]** [small-business-ru](https://github.com/ilyautov/small-business-ru) by [ilyautov](https://github.com/ilyautov) - Collection of 34 Russian-language skills for small businesses, such as a margin analyzer that breaks results down by product and shows how cost or volume changes affect margins; users supply their own data, and each skill can be installed on its own. Apache-2.0.
 - **[beta]** [Honey for Devs](https://github.com/Green-PT/honey-for-devs) by [Green-PT](https://github.com/Green-PT) - Hermes coding and handoff skill that asks coding agents to reuse existing code, shorten routine responses, and keep agent-to-agent handoffs compact, with safety carve-outs that keep input validation, error handling, and a runnable check; the skill itself needs no API key or separate paid service. MIT.
+- **[spideydata/spideydata-skills](https://github.com/spideydata/spideydata-skills)** — 65+ open-source `SKILL.md` agent skills ([catalog](https://kieapi.com/skills)) for live Google SERP, structured web scraping, Reddit, YouTube, and SEO research workflows.
 
 ### agentskills.io Ecosystem
 
